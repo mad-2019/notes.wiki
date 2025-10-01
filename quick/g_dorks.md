@@ -1,5 +1,5 @@
 # Google dork useful syntaxes
-* Important note: Read this [disclaimer](../disclaimer.md) before continue.
+* Important note: Read this [disclaimer](disclaimer.md) before continue.
 
 ## Looking for published (confidential/sensitive) files on a domain:
 site:example.com (filetype:pdf OR filetype:xls OR filetype:xlsx OR filetype:doc OR filetype:docx OR filetype:ppt OR filetype:pptx OR filetype:txt OR filetype:rtf OR filetype:odt OR filetype:ods OR filetype:odp OR filetype:env OR filetype:ini OR filetype:conf OR filetype:cfg OR filetype:xml OR filetype:json OR filetype:yaml OR filetype:yml OR filetype:log OR filetype:bak OR filetype:sql OR filetype:db OR filetype:htpasswd OR filetype:htaccess)
